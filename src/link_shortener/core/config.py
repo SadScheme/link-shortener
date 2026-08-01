@@ -4,7 +4,9 @@ from pydantic import BaseSettings
 
 
 class Settings(BaseSettings):
-    database_url: str = "postgresql+asyncpg://postgres:password@localhost:5432/link_shortener"
+    database_url: str = (
+        "postgresql+asyncpg://postgres:password@localhost:5432/link_shortener"
+    )
 
     class Config:
         env_file = ".env"
